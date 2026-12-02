@@ -8,7 +8,7 @@ export class SystemsCatalogFacade {
   private readonly repo = inject(SystemsCatalogRepository);
   private readonly sound = inject(SoundEngineService);
 
-  readonly categories: readonly SystemCategory[] = ['ALL', 'DISTRIBUTED', 'FINTECH', 'FULLSTACK'];
+  readonly categories: readonly SystemCategory[] = ['ALL', 'FINTECH', 'DISTRIBUTED', 'FULLSTACK'];
   readonly activeCategory = signal<SystemCategory>('ALL');
   private readonly allSystems = signal(this.repo.getAllSystems());
 

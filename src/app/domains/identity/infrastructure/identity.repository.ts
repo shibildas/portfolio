@@ -84,6 +84,12 @@ export class IdentityRepository {
   getSocialChannels(): readonly SocialChannel[] {
     return [
       {
+        id: 'fintech-stack',
+        label: 'FinTech 4-Rail Stack',
+        url: 'https://github.com/shibildas/fintech',
+        handle: 'github.com/shibildas/fintech',
+      },
+      {
         id: 'github',
         label: 'GitHub',
         url: 'https://github.com/shibildas',

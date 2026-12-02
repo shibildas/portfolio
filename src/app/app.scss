@@ -1196,6 +1196,95 @@
   }
 }
 
+.fintech-rails-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.85rem;
+  margin-bottom: 1.25rem;
+
+  @media (max-width: 1024px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (max-width: 560px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.rail-tile {
+  padding: 0.9rem 1rem;
+  border-radius: 14px;
+  background: rgba(6, 8, 13, 0.62);
+  border: 1px solid rgba(0, 245, 160, 0.16);
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.rail-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+}
+
+.rail-num {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.08em;
+  color: var(--accent-emerald);
+  text-transform: uppercase;
+}
+
+.rail-metric {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--accent-cyan);
+}
+
+.rail-name {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.rail-desc {
+  font-size: 0.76rem;
+  line-height: 1.48;
+  color: var(--text-secondary);
+}
+
+.article-card.featured-paper {
+  border-color: rgba(0, 245, 160, 0.36);
+  background: linear-gradient(155deg, rgba(0, 245, 160, 0.06), rgba(14, 21, 37, 0.82));
+}
+
+.skill-group-card.fintech-spotlight {
+  grid-column: 1 / -1;
+  border-color: rgba(0, 245, 160, 0.34);
+  background: linear-gradient(
+    145deg,
+    rgba(0, 245, 160, 0.055),
+    rgba(14, 21, 37, 0.84) 55%,
+    rgba(0, 217, 245, 0.04)
+  );
+
+  .skill-bars {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.95rem 1.75rem;
+
+    @media (max-width: 768px) {
+      grid-template-columns: 1fr;
+    }
+  }
+}
+
+.social-chip.social-chip-fintech {
+  border-color: rgba(0, 245, 160, 0.42);
+  color: var(--accent-emerald);
+}
+
 .project-card {
   display: flex;
   flex-direction: column;
@@ -1213,6 +1302,20 @@
 
   &.featured {
     border-color: rgba(0, 245, 160, 0.24);
+  }
+
+  &.flagship-wide {
+    grid-column: 1 / -1;
+    background: linear-gradient(
+      145deg,
+      rgba(0, 245, 160, 0.065),
+      rgba(14, 21, 37, 0.86) 45%,
+      rgba(0, 217, 245, 0.05)
+    );
+    border-color: rgba(0, 245, 160, 0.42);
+    box-shadow:
+      0 20px 55px rgba(0, 0, 0, 0.42),
+      0 0 36px rgba(0, 245, 160, 0.08);
   }
 
   &:hover {

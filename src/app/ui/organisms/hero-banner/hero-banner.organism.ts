@@ -29,10 +29,11 @@ import { MetricKpiCardMolecule } from '../../molecules/metric-kpi-card/metric-kp
 
             <p class="hero-subtitle">
               I’m <strong>{{ identity.profile().fullName }}</strong> — a Lead Software Engineer directing a
-              <strong>21-member cross-functional engineering team</strong> and architecting
-              fault-tolerant distributed backends, <strong>RabbitMQ (AMQP)</strong> event buses,
-              <strong>KrakenD</strong> API gateways, and mission-critical FinTech pipelines processing
-              <strong>₹1–3 Cr/month</strong> with zero payment leakage.
+              <strong>21-member cross-functional engineering team</strong> and specializing in
+              <strong>Payments &amp; FinTech Infrastructure</strong>, fault-tolerant distributed backends,
+              <strong>RabbitMQ (AMQP)</strong> event buses, and <strong>KrakenD</strong> API gateways—processing
+              <strong>₹1–3 Cr/month</strong> in production with zero payment leakage and engineering all
+              <strong>4 core financial rails</strong> from first principles.
             </p>
 
             <div class="hero-quote-box">
@@ -72,6 +73,7 @@ import { MetricKpiCardMolecule } from '../../molecules/metric-kpi-card/metric-kp
                   target="_blank"
                   rel="noopener noreferrer"
                   class="social-chip"
+                  [class.social-chip-fintech]="social.id === 'fintech-stack'"
                   (mouseenter)="sound.play('hover')"
                 >
                   <span>{{ social.label }}</span>

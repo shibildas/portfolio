@@ -7,4 +7,5 @@ export interface TechnicalPaper {
   readonly topics: readonly string[];
   readonly url: string;
   readonly accent: 'emerald' | 'cyan' | 'indigo';
+  readonly featured?: boolean;
 }

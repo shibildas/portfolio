@@ -17,7 +17,7 @@ import { TechChipAtom } from '../../atoms/tech-chip/tech-chip.atom';
             badgeVariant="indigo"
             titlePrefix="Published"
             titleAccent="Engineering Papers"
-            subtitle="Deep-dive technical guides on concurrency control, network communication protocols, and KrakenD API Gateways."
+            subtitle="Deep-dive technical guides on payments infrastructure, microservices patterns (Saga, CQRS, API Composition), deployment strategies, concurrency, and API gateways."
           />
 
           <a
@@ -41,6 +41,7 @@ import { TechChipAtom } from '../../atoms/tech-chip/tech-chip.atom';
               target="_blank"
               rel="noopener noreferrer"
               class="article-card"
+              [class.featured-paper]="paper.featured"
               [attr.data-accent]="paper.accent"
               (mouseenter)="sound.play('hover')"
             >
