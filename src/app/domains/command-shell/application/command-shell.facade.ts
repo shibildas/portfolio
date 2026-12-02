@@ -95,17 +95,24 @@ export class CommandShellFacade {
         break;
       case 'projects':
         lines = [
-          '1. RelayQueue -> High-Throughput Event Relay & Webhook Gateway (github.com/shibildas/RelayQueue)',
-          '2. Distributed AMQP Bus -> RabbitMQ consumer microservices & task orchestration',
-          '3. HDFC SmartGateway Engine -> Automated payment & ~1,000 monthly invoices engine',
-          '4. Reviewer Evaluation Platform -> PostGraphile GraphQL & React grading platform',
+          '1. Payments & Fintech Stack -> 4-Rail UPI Switch, Gateway & PCI Vault, Risk & Mandates (github.com/shibildas/fintech)',
+          '2. RelayQueue -> High-Throughput Event Relay & Webhook Gateway (github.com/shibildas/RelayQueue)',
+          '3. Distributed AMQP Bus -> RabbitMQ consumer microservices & task orchestration',
+          '4. HDFC SmartGateway Engine -> Automated payment & ~1,000 monthly invoices engine',
+          '5. Reviewer Evaluation Platform -> PostGraphile GraphQL & React grading platform',
         ];
         break;
       case 'papers':
         lines = [
-          '1. Concurrency Made Easy: A System Design Guide (Medium)',
-          '2. The Internet’s Secret Languages: Exploring Communication Protocols (Medium)',
-          '3. Streamlining Microservices with KrakenD: The Power of API Gateways (Medium)',
+          '1. Inside Modern Payments Infrastructure: Building All 4 Financial Rails From First Principles (Medium)',
+          '2. API Composition Explained: How Microservices Fake an SQL Join (And When It Breaks) (Medium)',
+          '3. The Saga Pattern Explained: How Microservices Survive Distributed Failures (Medium)',
+          '4. CQRS Explained From First Principles: Sales Dashboard From 11s to 3ms (Medium)',
+          '5. 6 Software Deployment Strategies Every Engineer Should Know (Medium)',
+          '6. 8 Unwritten Laws of Clean REST API Design (Medium)',
+          '7. Concurrency Made Easy: A System Design Guide (Medium)',
+          '8. The Internet’s Secret Languages: Exploring Communication Protocols (Medium)',
+          '9. Streamlining Microservices with KrakenD: The Power of API Gateways (Medium)',
         ];
         break;
       case 'contact':

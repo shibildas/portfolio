@@ -23,13 +23,17 @@ import { ProgressMeterAtom } from '../../atoms/progress-meter/progress-meter.ato
 
         <div class="skills-grid">
           @for (group of career.skillGroups(); track group.category) {
-            <div class="skill-group-card" (mouseenter)="sound.play('hover')">
+            <div
+              class="skill-group-card"
+              [class.fintech-spotlight]="group.spotlight"
+              (mouseenter)="sound.play('hover')"
+            >
               <div class="skill-group-header">
                 <div>
                   <h3 class="group-title">{{ group.category }}</h3>
                   <p class="group-subtitle">{{ group.subtitle }}</p>
                 </div>
-                <span class="group-badge">{{ group.skills.length }} Core Areas</span>
+                <span class="group-badge">{{ group.badgeLabel ?? (group.skills.length + ' Core Areas') }}</span>
               </div>
 
               <div class="skill-bars">

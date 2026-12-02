@@ -18,5 +18,7 @@ export interface SkillGroup {
   readonly category: string;
   readonly icon: string;
   readonly subtitle: string;
+  readonly badgeLabel?: string;
+  readonly spotlight?: boolean;
   readonly skills: readonly TechnicalCapability[];
 }

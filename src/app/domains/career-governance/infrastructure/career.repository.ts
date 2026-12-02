@@ -82,6 +82,45 @@ export class CareerRepository {
   getSkillGroups(): readonly SkillGroup[] {
     return [
       {
+        category: 'Payments & FinTech Infrastructure',
+        icon: 'shield',
+        subtitle: 'First-principles financial rails, zero-sum ledgers & high-volume reconciliation',
+        badgeLabel: 'Flagship Domain • 6 Core Areas',
+        spotlight: true,
+        skills: [
+          {
+            name: 'Double-Entry Ledgers, Integer Paise Math & T+1 Settlement',
+            level: 97,
+            tag: 'Zero-Sum',
+          },
+          {
+            name: 'UPI Central Switch, ISO 8583 & 3-Way Reconciliation',
+            level: 95,
+            tag: '1,270 TPS',
+          },
+          {
+            name: 'Payment Gateways, Smart Acquirer Routing & AES-256-GCM PCI Vault',
+            level: 96,
+            tag: '0 PAN Leaks',
+          },
+          {
+            name: 'Real-Time Risk Engines, Ed25519 Device Binding & AST Rules',
+            level: 94,
+            tag: '<100ms',
+          },
+          {
+            name: 'RBI Mandates (UPI AutoPay, e-NACH), Proration & Dunning',
+            level: 95,
+            tag: 'Kill-Safe',
+          },
+          {
+            name: 'Production Gateways (HDFC SmartGateway, Razorpay, PayPal)',
+            level: 96,
+            tag: '₹1–3 Cr/mo',
+          },
+        ],
+      },
+      {
         category: 'Architecture & System Design',
         icon: 'layers',
         subtitle: 'High-availability distributed topologies',

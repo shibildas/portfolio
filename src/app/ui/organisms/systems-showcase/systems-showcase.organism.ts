@@ -39,6 +39,7 @@ import { TechChipAtom } from '../../atoms/tech-chip/tech-chip.atom';
             <article
               class="project-card"
               [class.featured]="project.featured"
+              [class.flagship-wide]="project.flagshipWide"
               (mouseenter)="sound.play('hover')"
             >
               <div class="project-top-bar">
@@ -50,14 +51,29 @@ import { TechChipAtom } from '../../atoms/tech-chip/tech-chip.atom';
               <p class="project-subtitle">{{ project.subtitle }}</p>
               <p class="project-description">{{ project.description }}</p>
 
-              <div class="arch-box">
-                <div class="arch-heading">Architectural Highlights</div>
-                <ul class="arch-list">
-                  @for (pt of project.architectureHighlights; track pt) {
-                    <li>{{ pt }}</li>
+              @if (project.rails?.length) {
+                <div class="fintech-rails-grid">
+                  @for (rail of project.rails; track rail.num) {
+                    <div class="rail-tile">
+                      <div class="rail-head">
+                        <span class="rail-num">{{ rail.num }}</span>
+                        <span class="rail-metric">{{ rail.metric }}</span>
+                      </div>
+                      <div class="rail-name">{{ rail.name }}</div>
+                      <div class="rail-desc">{{ rail.desc }}</div>
+                    </div>
                   }
-                </ul>
-              </div>
+                </div>
+              } @else {
+                <div class="arch-box">
+                  <div class="arch-heading">Architectural Highlights</div>
+                  <ul class="arch-list">
+                    @for (pt of project.architectureHighlights; track pt) {
+                      <li>{{ pt }}</li>
+                    }
+                  </ul>
+                </div>
+              }
 
               <div class="project-footer">
                 <div class="tech-tags">
@@ -66,19 +82,37 @@ import { TechChipAtom } from '../../atoms/tech-chip/tech-chip.atom';
                   }
                 </div>
 
-                @if (project.github) {
-                  <a
-                    [href]="project.github"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="project-link"
-                    (click)="sound.play('click')"
-                  >
-                    <span>View Source on GitHub</span>
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                      <path d="M7 17L17 7M7 7h10v10" />
-                    </svg>
-                  </a>
+                @if (project.github || project.articleUrl) {
+                  <div style="display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;">
+                    @if (project.github) {
+                      <a
+                        [href]="project.github"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link"
+                        (click)="sound.play('click')"
+                      >
+                        <span>{{ project.flagshipWide ? 'Explore Fintech Repo' : 'View Source on GitHub' }}</span>
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                          <path d="M7 17L17 7M7 7h10v10" />
+                        </svg>
+                      </a>
+                    }
+                    @if (project.articleUrl) {
+                      <a
+                        [href]="project.articleUrl"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link"
+                        (click)="sound.play('click')"
+                      >
+                        <span>Read Architecture Essay</span>
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                          <path d="M7 17L17 7M7 7h10v10" />
+                        </svg>
+                      </a>
+                    }
+                  </div>
                 }
               </div>
             </article>
