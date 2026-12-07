@@ -12,15 +12,15 @@ export class IdentityRepository {
     return {
       fullName: 'Shibil Das T P',
       shortName: 'SHIBIL DAS',
-      roleTitle: 'Lead Software Engineer',
+      roleTitle: 'Senior Backend Engineer, Payments',
       location: 'Bengaluru, Karnataka',
-      availabilityStatus: 'Available for Staff / Lead Roles',
-      heroHeadlinePrefix: 'Engineering',
-      heroHeadlineAccent: 'Systems That Scale.',
+      availabilityStatus: 'Open to senior backend roles in fintech · Immediate joiner',
+      heroHeadlinePrefix: 'Payment systems',
+      heroHeadlineAccent: 'where every rupee balances.',
       signatureQuote:
-        'Progressed from Junior to Lead Software Engineer in 3+ years by combining deep distributed-systems rigor with AI-accelerated engineering velocity (+35% faster delivery).',
+        'Promoted from Junior to Lead in two years. I own money paths end to end: idempotent APIs, exactly-once debits, double-entry ledgers and reconciliation.',
       executiveSummary:
-        'Lead Software Engineer directing a 21-member cross-functional engineering team and architecting fault-tolerant distributed backends, RabbitMQ (AMQP) event buses, KrakenD API gateways, and mission-critical FinTech pipelines processing ₹1–3 Cr/month with zero payment leakage.',
+        'Backend engineer in Node.js, TypeScript and PostgreSQL. I architected and ran a payment collection and billing engine on HDFC Bank SmartGateway that processes ₹1–3 crore a month, led a team of 21, and built an open-source stack covering UPI-style switching, card tokenisation, real-time risk and mandates.',
       portraitAssetPath: 'shibil-das.jpg',
       email: 'shibildas@gmail.com',
       phone: '+91 9633450878',
@@ -40,7 +40,7 @@ export class IdentityRepository {
         value: '₹1–3 Cr',
         suffix: '/mo',
         label: 'Payment Volume Processed',
-        detail: 'Zero payment leakage via HDFC SmartGateway & ~1,000 automated monthly tax invoices',
+        detail: 'HDFC SmartGateway engine with automated reconciliation & 1,000+ GST invoices a month',
         accent: 'cyan',
       },
       {
@@ -64,7 +64,7 @@ export class IdentityRepository {
     return [
       {
         institution: 'Packapeer Academy (Brototype)',
-        period: 'Sep 2022 – Jul 2023',
+        period: '',
         location: 'Calicut, Kerala',
         degree: 'Intensive Full-Stack Software Engineering (MERN & Distributed Systems)',
         detail:
@@ -72,7 +72,7 @@ export class IdentityRepository {
       },
       {
         institution: 'SVS College of Engineering',
-        period: '2009 – 2013',
+        period: '',
         location: 'Coimbatore, Tamil Nadu',
         degree: 'Bachelor of Engineering (B.E.) in Mechanical Engineering',
         detail:

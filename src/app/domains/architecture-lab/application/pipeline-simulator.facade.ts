@@ -32,7 +32,7 @@ export class PipelineSimulatorFacade {
       step: 4,
       name: 'Settlement & DLQ Guard',
       tech: 'PostgreSQL / Full Jitter',
-      desc: 'Zero-leakage transaction commit or exponential backoff with Full Jitter',
+      desc: 'Exactly-once ledger commit or exponential backoff with Full Jitter',
     },
   ];
 

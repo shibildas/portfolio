@@ -16,7 +16,7 @@ import { PipelineStageCardMolecule } from '../../molecules/pipeline-stage-card/p
             badgeVariant="emerald"
             titlePrefix="Live Distributed"
             titleAccent="Event Pipeline Simulator"
-            subtitle="Experience how my production architectures handle high-concurrency webhooks, Redis idempotency locking, RabbitMQ (AMQP) message routing, and zero-leakage PostgreSQL financial settlement."
+            subtitle="Experience how my production architectures handle high-concurrency webhooks, Redis idempotency locking, RabbitMQ (AMQP) message routing, and exactly-once PostgreSQL ledger settlement."
           />
 
           <button

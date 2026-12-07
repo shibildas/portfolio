@@ -28,12 +28,11 @@ import { MetricKpiCardMolecule } from '../../molecules/metric-kpi-card/metric-kp
             </h1>
 
             <p class="hero-subtitle">
-              I’m <strong>{{ identity.profile().fullName }}</strong> — a Lead Software Engineer directing a
-              <strong>21-member cross-functional engineering team</strong> and specializing in
-              <strong>Payments &amp; FinTech Infrastructure</strong>, fault-tolerant distributed backends,
-              <strong>RabbitMQ (AMQP)</strong> event buses, and <strong>KrakenD</strong> API gateways—processing
-              <strong>₹1–3 Cr/month</strong> in production with zero payment leakage and engineering all
-              <strong>4 core financial rails</strong> from first principles.
+              I’m <strong>{{ identity.profile().fullName }}</strong>, a backend engineer in
+              <strong>Node.js, TypeScript and PostgreSQL</strong>. I architected and ran a payment and billing
+              engine on <strong>HDFC Bank SmartGateway</strong> that processes <strong>₹1–3 crore a month</strong>,
+              led a team of <strong>21 engineers</strong>, and built an open-source stack covering
+              <strong>UPI-style switching, card tokenisation, real-time risk and mandates</strong>.
             </p>
 
             <div class="hero-quote-box">

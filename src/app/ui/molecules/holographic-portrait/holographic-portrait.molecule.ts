@@ -22,7 +22,7 @@ import { ExecutiveProfile } from '../../../domains/identity/domain/identity.mode
         <span class="chip-icon cyan">🛡️</span>
         <div>
           <div class="chip-title">₹1–3 Cr / Month</div>
-          <div class="chip-sub">Zero Payment Leakage</div>
+          <div class="chip-sub">HDFC SmartGateway</div>
         </div>
       </div>
 
@@ -50,14 +50,14 @@ import { ExecutiveProfile } from '../../../domains/identity/domain/identity.mode
           <div class="caption-header">
             <div>
               <h2 class="caption-name">{{ profile().fullName }}</h2>
-              <p class="caption-role">{{ profile().roleTitle }} &#64; Packapeer</p>
+              <p class="caption-role">{{ profile().roleTitle }}</p>
             </div>
             <span class="live-badge">
               <span class="live-dot"></span>
-              ACTIVE
+              OPEN TO WORK
             </span>
           </div>
-          <div class="caption-quote">“Engineering systems that scale.”</div>
+          <div class="caption-quote">“Every rupee balances.”</div>
         </div>
       </div>
     </div>

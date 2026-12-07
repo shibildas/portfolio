@@ -9,17 +9,17 @@ export class SystemsCatalogRepository {
         id: 'fintech-infrastructure-stack',
         title: 'Payments & Fintech Infrastructure Stack',
         subtitle:
-          'Zero-Dependency TypeScript Monorepo on Node.js 24 — UPI Switch, Merchant Gateway & PCI Vault, Consumer Risk Engine & RBI Mandates',
+          'TypeScript on Node.js 24 & PostgreSQL — UPI Switch, Merchant Gateway & Card Vault, Consumer Risk Engine & Mandates',
         category: 'FINTECH',
         badge: 'Flagship FinTech Architecture • 4 Financial Rails',
-        metrics: '1,270 TPS • p95 1.05ms • 10k Cycles / 14.6ms • 85/85 Tests',
+        metrics: '0 Duplicate Debits • 0 PAN Leaks • 113 Tests in CI',
         description:
-          'Production-grade, zero-external-runtime-dependency TypeScript monorepo implementing all four core rails of modern Indian payments infrastructure from first principles. Engineered around strict integer paise math, an append-only double-entry ledger with SQLite immutability triggers, cryptographic isolation, and 19 applied Fintech DSA modules.',
+          'Four connected services that model Indian payment rails end to end. Banks, acquirers and networks are simulators; the money logic is real: integer paise, an append-only double-entry ledger enforced by PL/pgSQL triggers, one PostgreSQL schema per service, and a test behind every guarantee.',
         architectureHighlights: [],
         rails: [
           {
             num: 'Rail 01',
-            metric: '1,270 TPS • p95 1.05ms',
+            metric: 'Exactly-once by RRN',
             name: 'UPI Central Switch',
             desc: '6-hop ISO 8583 pay flow, exactly-once debit under concurrency, DEBIT_UNKNOWN CHK probes, 0420 auto-reversals & 6-class 3-way recon.',
           },
@@ -37,20 +37,20 @@ export class SystemsCatalogRepository {
           },
           {
             num: 'Rail 04',
-            metric: '10k Cycles in 14.6ms',
+            metric: '10k Cycles in ≈1.3s',
             name: 'RBI Mandates & Core',
-            desc: 'UPI AutoPay & e-NACH mandates, 24h pre-debit notice gate, kill-safe execution_key runner (0 duplicates), Day 1/3/7 dunning & 19 Fintech DSA modules.',
+            desc: 'UPI AutoPay & e-NACH mandates, 24h pre-debit notice gate, kill-safe execution_key runner (0 duplicates), Day 1/3/7 dunning, proration & invoices.',
           },
         ],
         tech: [
           'Node.js 24',
           'TypeScript',
-          'node:sqlite',
+          'PostgreSQL',
           'ISO 8583',
           'Double-Entry Ledger',
           'AES-256-GCM PCI Vault',
           'Ed25519',
-          '19 Fintech DSA Modules',
+          '113 Tests in CI',
         ],
         github: 'https://github.com/shibildas/fintech',
         articleUrl:
@@ -64,7 +64,7 @@ export class SystemsCatalogRepository {
         subtitle: 'High-Throughput Asynchronous Event Relay & Webhook Gateway',
         category: 'DISTRIBUTED',
         badge: 'Flagship Open-Source System',
-        metrics: '99.98% SLA • p99 Latency Telemetry',
+        metrics: 'Timing-safe HMAC • Full-Jitter Retries • DLQ Replay',
         description:
           'Enterprise shock-absorber and asynchronous webhook gateway engineered for zero data-loss delivery. Features constant-time HMAC-SHA256 verification, Redis-backed idempotency deduplication, exponential backoff with Full Jitter, and 1-click Dead-Letter Queue (DLQ) replay.',
         architectureHighlights: [
@@ -118,7 +118,7 @@ export class SystemsCatalogRepository {
         badge: 'Mission-Critical FinTech',
         metrics: '₹1–3 Cr / Month • ~1,000 Auto-Invoices/mo',
         description:
-          'Architected end-to-end automated payment processing integrated with HDFC SmartGateway, handling ₹1–3 Crore in monthly transaction volume with zero payment leakage and instantaneous reconciliation.',
+          'Architected end-to-end automated payment processing integrated with HDFC SmartGateway, handling ₹1–3 Crore in monthly transaction volume with automated ledger reconciliation.',
         architectureHighlights: [
           'Idempotent webhook reconciliation ensuring zero duplicate charges or dropped state updates',
           'Automated generation and dispatch of ~1,000 monthly facilitation tax invoices',

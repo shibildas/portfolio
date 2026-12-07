@@ -15,7 +15,7 @@ import { SectionBadgeAtom } from '../../atoms/section-badge/section-badge.atom';
           @for (edu of identity.education(); track edu.institution) {
             <div class="edu-card" (mouseenter)="sound.play('hover')">
               <div class="edu-top">
-                <span class="edu-period">{{ edu.period }}</span>
+                @if (edu.period) {<span class="edu-period">{{ edu.period }}</span>}
                 <span class="edu-loc">{{ edu.location }}</span>
               </div>
               <h3 class="edu-degree">{{ edu.degree }}</h3>
@@ -31,11 +31,11 @@ import { SectionBadgeAtom } from '../../atoms/section-badge/section-badge.atom';
           <div class="contact-content">
             <app-section-badge label="INITIATE CONNECTION" variant="emerald" />
             <h2 class="contact-heading">
-              Ready to Architect <span class="gradient-text">High-Scale Systems Together?</span>
+              Hiring for <span class="gradient-text">payments or fintech backend?</span>
             </h2>
             <p class="contact-sub">
-              Available for Lead Software Engineer, Staff Engineer, and Distributed Systems
-              Architecture opportunities in Bengaluru or Remote/Hybrid.
+              Open to senior backend roles in payments and fintech. I can join immediately and I'm
+              ready to relocate: Bengaluru, Hyderabad, Mumbai, Gurugram or remote.
             </p>
 
             <div class="contact-direct-grid">
