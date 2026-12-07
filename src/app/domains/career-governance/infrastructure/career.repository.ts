@@ -7,10 +7,10 @@ export class CareerRepository {
     return [
       {
         title: 'Lead Software Engineer',
-        period: 'Oct 2025 – Present',
+        period: 'Oct 2025 – Nov 2026',
         company: 'Packapeer Academy Private Limited',
         location: 'Bengaluru, Karnataka',
-        badge: 'Current Role • Managing 21 Engineers',
+        badge: 'Led 21 Engineers',
         highlights: [
           'Own architecture and technical delivery across backend microservices, KrakenD API gateway integrations, and full-stack web applications supporting 2,500–2,800 active daily students/staff and 10,000+ daily web visitors.',
           'Provide direct people management for a 21-member cross-functional engineering team, driving technical mentorship, performance evaluations, Liquibase database standards, and AWS cloud governance.',
@@ -37,7 +37,7 @@ export class CareerRepository {
         location: 'Bengaluru, Karnataka',
         badge: 'Promoted in 12 Months',
         highlights: [
-          'Architected automated payment processing with HDFC SmartGateway, processing ₹1–3 Cr in monthly transaction volume with zero payment leakage, and automated ~1,000 monthly facilitation invoices.',
+          'Architected automated payment processing with HDFC SmartGateway, processing ₹1–3 Cr in monthly transaction volume with automated ledger reconciliation, and automated ~1,000 monthly facilitation invoices.',
           'Engineered automated admission onboarding and verification pipelines, cutting manual verification turnaround time from 2 days to instantaneous.',
           'Built high-throughput reviewer evaluation platforms using TypeScript, React, Redux Toolkit, PostGraphile (GraphQL), and PostgreSQL, scaling weekly student assessments across multiple campuses.',
           'Developed a real-time support platform featuring WebSockets, Redis caching, and AWS S3 presigned uploads to handle high-concurrency student query routing and media processing.',
@@ -96,7 +96,7 @@ export class CareerRepository {
           {
             name: 'UPI Central Switch, ISO 8583 & 3-Way Reconciliation',
             level: 95,
-            tag: '1,270 TPS',
+            tag: 'Exactly-once',
           },
           {
             name: 'Payment Gateways, Smart Acquirer Routing & AES-256-GCM PCI Vault',

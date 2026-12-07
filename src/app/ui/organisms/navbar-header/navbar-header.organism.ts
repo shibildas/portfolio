@@ -17,7 +17,7 @@ import { IdentityFacade } from '../../../domains/identity/application/identity.f
           </span>
           <div class="brand-text">
             <span class="brand-name">{{ identity.profile().shortName }}</span>
-            <span class="brand-role">LEAD SOFTWARE ENGINEER</span>
+            <span class="brand-role">BACKEND · PAYMENTS</span>
           </div>
         </a>
 

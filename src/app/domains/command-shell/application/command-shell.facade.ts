@@ -62,7 +62,7 @@ export class CommandShellFacade {
         break;
       case 'whoami':
         lines = [
-          'Shibil Das T P — Lead Software Engineer @ Packapeer Academy (Bengaluru)',
+          'Shibil Das T P — Senior Backend Engineer, Payments (ex-Lead @ Packapeer Academy, Bengaluru)',
           '• Direct people management for a 21-member cross-functional engineering team.',
           '• Progressed from Junior -> Senior -> Lead Engineer in 3+ years.',
           '• Specializes in TypeScript, Node.js, React, RabbitMQ (AMQP), KrakenD, PostgreSQL & Redis.',
@@ -71,7 +71,7 @@ export class CommandShellFacade {
       case 'impact':
         lines = [
           '• 21 Engineers Managed: Mentorship, RFCs, Liquibase standards & AWS governance.',
-          '• ₹1–3 Cr/mo Processed: HDFC SmartGateway integration with zero payment leakage.',
+          '• ₹1–3 Cr/mo Processed: HDFC SmartGateway integration with automated reconciliation.',
           '• 10,000+ Daily Visitors & 2,800+ Daily Active Students/Staff.',
           '• 35% Lead Time Reduction: AI prompt-driven engineering workflows (2x deploy velocity).',
         ];
